@@ -5,7 +5,7 @@
    2) spot(3D 사무실의 물건): desk 책상 · shelf 책장 · table 상담 탁자 · board 칠판 · counter 안내 데스크 · kiosk 세움 화면(새 도구 기본)
    3) pic: img/ 안의 굿균 그림 이름(없으면 hello). tags: work 매일 업무 · doc 문서·AI · rule 지침·제도 · new 처음
    4) navLabel: 3D 화면 아래 번호 단추에 쓸 짧은 이름(없으면 short의 첫 낱말)
-   5) 사무실 자리는 들어온 순서대로 자동 배치(최대 9개). 순서를 바꾸면 자리도 바뀜. */
+   5) 사무실 자리는 들어온 순서대로 자동 배치(최대 10개). 순서를 바꾸면 자리도 바뀜. */
 window.JAHWAL_TOOLS = [
   {
     id: 'tools', title: '사회복지사 업무 도구', short: '업무 도구', sub: '실무자 도구 모음', who: '실무자',
@@ -77,5 +77,13 @@ window.JAHWAL_TOOLS = [
     note: '설치·로그인 없이 브라우저에서 바로. 사진은 어디에도 보내지 않아요. 누끼는 처음 한 번 엔진(26~99MB)을 받아요.',
     links: [{ label: '열어 보기', url: 'https://jahwalktg.github.io/jahwal-photo/' }],
     tags: ['work', 'doc'], color: '#0F6B66', pic: 'hello', spot: 'board', navLabel: '사진'
+  },
+  {
+    id: 'motion', title: '즉석 모션그래픽', short: '모션그래픽', sub: '로고·글자만 바꿔 바로 GIF·MP4로', who: '행사 담당 · 발표 준비',
+    desc: '행사 화면과 PPT에 넣을 움직이는 장면 70가지. 국민의례(음원)·시상·호명·카운트다운·타이머·숫자 올라가기·조직도·명절 인사까지 글자만 바꿔 1~2분에 받아요. 급할 땐 전체화면으로 바로 재생, 여러 장면은 골라 담아 PPT 한 파일로.',
+    feats: ['장면 70가지', '디자인 테마 7종', 'MP4·GIF·PNG', '전체화면 재생', 'PPT 묶음', '국민의례 음원'],
+    note: '설치·로그인 없이 브라우저에서 바로 만들어요. 입력한 글·사진은 어디에도 보내지 않아요.',
+    links: [{ label: '열어 보기', url: 'https://jahwalktg.github.io/jahwal-motion/' }],
+    tags: ['work'], color: '#7C3AED', pic: 'hello', spot: 'board', navLabel: '모션'
   }
 ];
