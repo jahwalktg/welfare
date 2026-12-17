@@ -261,7 +261,7 @@ h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--amber-b
 (function(){
   var $=function(s){return document.querySelector(s);};
   /* 카드 그리기 — 목록은 tools.js */
-  var T=window.JAHWAL_TOOLS||[],K=['','한','두','세','네','다섯','여섯','일곱','여덟','아홉','열'];
+  var T=window.JAHWAL_TOOLS||[],K=['','한','두','세','네','다섯','여섯','일곱','여덟','아홉','열','열한','열두'];
   function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   document.querySelectorAll('.cnt').forEach(function(e){e.textContent=K[T.length]||T.length;});
   $('#grid').innerHTML=T.map(function(t,i){
